@@ -1,0 +1,5 @@
+# Keep data files byte-for-byte identical on every OS so SHA256SUMS.txt stays valid
+*.arff -text
+*.csv -text
+data/raw/SHA256SUMS.txt -text
+*.png binary
