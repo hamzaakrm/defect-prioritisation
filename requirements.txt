@@ -1,9 +1,11 @@
-# Versions used to produce the reported results (Python 3.10+)
-pandas==2.3.3
-numpy==2.2.6
-scipy==1.15.3
-scikit-learn==1.7.2
-matplotlib==3.10.9
+# Minimum versions; these all have ready-made wheels for Python 3.11-3.14.
+# Exact versions used for reported results are recorded in requirements-lock.txt
+# (create with: pip freeze > requirements-lock.txt).
+pandas>=2.3.3
+numpy>=2.3.3
+scipy>=1.16.2
+scikit-learn>=1.7.2
+matplotlib>=3.10.7
 jupyter
 nbconvert
 pytest
