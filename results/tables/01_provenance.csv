@@ -1,0 +1,4 @@
+dataset,file,source,commit,version,sha256
+CM1,data/raw/mdp_original/CM1.arff,https://github.com/klainfo/NASADefectDataset,9a25ad697a4f3177ea541392e9ed21005d5f7aa1,"NASA MDP original (pre-cleaning), as redistributed by Shepperd et al. (2013)",49a2724bd22c3c528edd9c52abc7f18e0741025aa6007ff4bfe8b2cf4cf5aac5
+KC1,data/raw/mdp_original/KC1.arff,https://github.com/klainfo/NASADefectDataset,9a25ad697a4f3177ea541392e9ed21005d5f7aa1,"NASA MDP original (pre-cleaning), as redistributed by Shepperd et al. (2013)",c1e586994b089e339d10faa8cf8fdb19003807be2f6e997777e6db2e6ffb7fe5
+PC1,data/raw/mdp_original/PC1.arff,https://github.com/klainfo/NASADefectDataset,9a25ad697a4f3177ea541392e9ed21005d5f7aa1,"NASA MDP original (pre-cleaning), as redistributed by Shepperd et al. (2013)",118f87880ea3f1095cb128ddf5ed0efa6e8291bf55bf68df680f79e06cef3925

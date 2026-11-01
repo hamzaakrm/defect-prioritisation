@@ -1,0 +1,19 @@
+,CM1,KC1,PC1
+rows_raw,505,2107,1107
+defective_raw,48,325,76
+dropped_columns_missing,DECISION_DENSITY,-,DECISION_DENSITY
+rows_missing,0,0,0
+rows_implausible,0,11,48
+rows_inconsistent,2,253,13
+rows_duplicate,49,680,103
+dropped_columns_constant,"GLOBAL_DATA_COMPLEXITY, GLOBAL_DATA_DENSITY, PATHOLOGICAL_COMPLEXITY",-,"GLOBAL_DATA_COMPLEXITY, GLOBAL_DATA_DENSITY, PATHOLOGICAL_COMPLEXITY"
+rows_clean,454,1163,943
+defective_clean,46,294,63
+n_features_clean,36,21,36
+flag_R3a_negative,0,0,0
+flag_R3b_loc_not_positive,0,0,48
+flag_R3c_non_integer_count,0,0,0
+flag_R3d_halstead_length,0,0,0
+flag_R3e_cc_gt_operators,0,11,0
+flag_R3f_loc_lt_executable,0,0,0
+defect_rate_clean,0.1013,0.2528,0.0668
