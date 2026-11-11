@@ -1,0 +1,13 @@
+,Recall@10%LOC,Recall@10%LOC,Recall@10%LOC,Recall@30%LOC,Recall@30%LOC,Recall@30%LOC,Recall@top 20% modules,Recall@top 20% modules,Recall@top 20% modules,LOC actually inspected at 20% budget,LOC actually inspected at 20% budget,LOC actually inspected at 20% budget
+dataset,CM1,KC1,PC1,CM1,KC1,PC1,CM1,KC1,PC1,CM1,KC1,PC1
+strategy,,,,,,,,,,,,
+Logistic Regression,7.9,5.8,11.1,29.4,23.1,38.3,56.2,38.3,62.0,16.6,18.9,16.5
+Random Forest,10.5,11.1,16.5,26.7,31.5,51.0,43.7,40.3,67.2,16.4,18.9,17.1
+Naive Bayes,3.5,3.8,9.8,14.2,17.1,30.7,48.3,35.1,52.6,16.7,18.2,15.7
+Logistic Regression ÷ LOC,20.8,22.4,27.9,52.1,48.8,49.2,23.0,11.1,22.0,19.4,19.7,19.4
+Random Forest ÷ LOC,18.7,22.1,26.2,49.0,52.7,53.8,20.4,17.6,27.7,19.4,19.5,19.0
+Naive Bayes ÷ LOC,12.8,14.4,11.7,37.6,32.7,31.6,26.6,26.1,40.7,19.2,19.5,18.8
+Largest first,2.6,3.5,4.2,15.1,15.4,26.3,48.8,34.6,51.3,17.3,18.5,16.2
+Smallest first,10.3,21.9,9.4,37.0,49.0,33.3,1.8,7.8,7.6,19.6,19.7,19.7
+Most complex first,3.6,2.6,1.7,16.5,16.1,17.6,42.4,34.2,39.4,17.2,18.9,15.8
+Random,9.4,9.6,8.8,29.2,29.4,28.5,19.9,19.8,19.3,18.3,19.1,18.4

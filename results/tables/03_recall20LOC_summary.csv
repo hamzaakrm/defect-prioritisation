@@ -1,0 +1,31 @@
+dataset,strategy,mean,sd,p5,p95
+CM1,Logistic Regression,17.2,11.6,0.0,33.3
+CM1,Random Forest,18.8,9.9,0.0,33.3
+CM1,Naive Bayes,9.1,7.4,0.0,22.2
+CM1,Logistic Regression ÷ LOC,36.4,14.8,11.1,55.6
+CM1,Random Forest ÷ LOC,35.5,14.4,11.1,54.4
+CM1,Naive Bayes ÷ LOC,24.4,13.9,0.0,44.4
+CM1,Largest first,9.2,9.3,0.0,22.2
+CM1,Smallest first,22.8,15.0,0.0,44.4
+CM1,Most complex first,10.5,10.8,0.0,31.1
+CM1,Random,19.3,0.7,18.1,20.3
+KC1,Logistic Regression,14.5,4.0,8.3,20.7
+KC1,Random Forest,21.9,5.7,13.5,30.6
+KC1,Naive Bayes,9.6,3.6,4.9,17.0
+KC1,Logistic Regression ÷ LOC,35.2,5.7,27.6,44.2
+KC1,Random Forest ÷ LOC,39.1,5.9,30.0,48.3
+KC1,Naive Bayes ÷ LOC,24.3,6.8,13.8,34.5
+KC1,Largest first,8.7,3.0,3.4,13.8
+KC1,Smallest first,36.0,6.4,25.3,46.7
+KC1,Most complex first,8.4,3.8,3.3,13.8
+KC1,Random,19.5,0.2,19.2,19.9
+PC1,Logistic Regression,25.3,16.0,0.0,50.0
+PC1,Random Forest,33.2,17.7,0.0,66.7
+PC1,Naive Bayes,20.4,12.4,0.0,42.5
+PC1,Logistic Regression ÷ LOC,38.7,16.0,16.7,66.7
+PC1,Random Forest ÷ LOC,37.0,13.5,16.7,62.4
+PC1,Naive Bayes ÷ LOC,22.0,15.9,0.0,50.0
+PC1,Largest first,14.7,12.9,0.0,33.3
+PC1,Smallest first,18.8,15.2,0.0,42.9
+PC1,Most complex first,8.8,10.3,0.0,31.2
+PC1,Random,18.6,1.0,16.9,20.0

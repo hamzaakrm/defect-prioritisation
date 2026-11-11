@@ -1,0 +1,4 @@
+dataset,folds,repeats,outer_splits
+CM1,5,5,25
+KC1,10,5,50
+PC1,10,5,50

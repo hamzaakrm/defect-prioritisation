@@ -1,0 +1,19 @@
+dataset,model,vs,mean_diff_pp,sd,p5,p95,folds_model_better_%,verdict@2.5pp,verdict@5pp,verdict@10pp
+CM1,Logistic Regression,Smallest first,-5.7,20.3,-33.3,23.4,32.0,worse,worse,no practical diff.
+CM1,Random Forest,Smallest first,-4.0,16.4,-28.6,12.3,40.0,worse,no practical diff.,no practical diff.
+CM1,Naive Bayes,Smallest first,-13.8,15.9,-38.5,10.1,16.0,worse,worse,worse
+CM1,Logistic Regression ÷ LOC,Smallest first,13.6,17.9,-17.8,42.2,72.0,better,better,better
+CM1,Random Forest ÷ LOC,Smallest first,12.6,16.5,-19.2,31.4,76.0,better,better,better
+CM1,Naive Bayes ÷ LOC,Smallest first,1.5,25.5,-42.2,33.3,48.0,no practical diff.,no practical diff.,no practical diff.
+KC1,Logistic Regression,Smallest first,-21.5,8.0,-32.3,-8.6,0.0,worse,worse,worse
+KC1,Random Forest,Smallest first,-14.1,9.1,-29.5,0.0,2.0,worse,worse,worse
+KC1,Naive Bayes,Smallest first,-26.4,8.5,-39.1,-12.1,0.0,worse,worse,worse
+KC1,Logistic Regression ÷ LOC,Smallest first,-0.9,3.8,-7.3,3.4,32.0,no practical diff.,no practical diff.,no practical diff.
+KC1,Random Forest ÷ LOC,Smallest first,3.1,6.4,-6.8,12.4,64.0,better,no practical diff.,no practical diff.
+KC1,Naive Bayes ÷ LOC,Smallest first,-11.7,10.7,-28.9,6.8,16.0,worse,worse,worse
+PC1,Logistic Regression,Smallest first,6.5,21.6,-28.6,38.6,48.0,better,better,no practical diff.
+PC1,Random Forest,Smallest first,14.4,23.1,-16.7,50.0,62.0,better,better,better
+PC1,Naive Bayes,Smallest first,1.6,21.4,-25.8,27.4,50.0,no practical diff.,no practical diff.,no practical diff.
+PC1,Logistic Regression ÷ LOC,Smallest first,19.9,18.4,0.0,50.0,74.0,better,better,better
+PC1,Random Forest ÷ LOC,Smallest first,18.2,20.2,-16.7,50.0,76.0,better,better,better
+PC1,Naive Bayes ÷ LOC,Smallest first,3.2,23.2,-33.3,33.3,48.0,better,no practical diff.,no practical diff.

@@ -30,3 +30,17 @@ MAX_FEATURE_MISSING_FRACTION = 0.05  # drop a metric column if more than 5% of r
 MIN_DEFECTIVE_MODULES = 30           # exclusion criterion after cleaning
 
 RANDOM_SEED = 42
+
+# Outer validation (proposal Section 4.5): repeated stratified k-fold.
+N_REPEATS = 5
+N_FOLDS = 10
+MIN_DEFECTIVE_PER_TEST_FOLD = 5      # if 10 folds would give fewer, use REDUCED_FOLDS
+REDUCED_FOLDS = 5
+MODELS_DIR = ROOT / "models"
+PRACTICAL_THRESHOLD_PP = 5.0         # provisional practical difference in Recall@20%LOC
+SENSITIVITY_THRESHOLDS_PP = (2.5, 5.0, 10.0)
+
+
+def n_folds_for(n_defective: int) -> int:
+    """10 folds unless that leaves fewer than MIN_DEFECTIVE_PER_TEST_FOLD defective per test fold."""
+    return N_FOLDS if n_defective / N_FOLDS >= MIN_DEFECTIVE_PER_TEST_FOLD else REDUCED_FOLDS

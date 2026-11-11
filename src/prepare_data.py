@@ -65,14 +65,14 @@ def main() -> None:
     config.TABLES_DIR.mkdir(parents=True, exist_ok=True)
 
     screen = screening_table()
-    screen.to_csv(config.TABLES_DIR / "01_dataset_screening.csv", index=False)
-    provenance_table().to_csv(config.TABLES_DIR / "01_provenance.csv", index=False)
-    shepperd_crosscheck().to_csv(config.TABLES_DIR / "01_shepperd_dpp_crosscheck.csv", index=False)
+    screen.to_csv(config.TABLES_DIR / "01_dataset_screening.csv", index=False, lineterminator="\n")
+    provenance_table().to_csv(config.TABLES_DIR / "01_provenance.csv", index=False, lineterminator="\n")
+    shepperd_crosscheck().to_csv(config.TABLES_DIR / "01_shepperd_dpp_crosscheck.csv", index=False, lineterminator="\n")
 
     for name in config.STUDY_DATASETS:
         clean_df, _ = cleaning.clean(data_io.load_raw(name), name)
         clean_df.insert(0, "module_id", [f"{name}_{i:05d}" for i in range(len(clean_df))])
-        clean_df.to_csv(config.PROCESSED_DIR / f"{name}_clean.csv", index=False)
+        clean_df.to_csv(config.PROCESSED_DIR / f"{name}_clean.csv", index=False, lineterminator="\n")
         print(f"{name}: {len(clean_df)} modules, {int(clean_df[config.LABEL_COL].sum())} defective")
 
 
