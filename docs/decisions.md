@@ -18,6 +18,12 @@ Record every analysis decision here with its date and reason, so it can be cited
 | 2026-11-11 | Ties broken at random: 200 draws per strategy per fold, 1,000 for Random | Proposal Section 4.5 |
 | 2026-11-11 | Added effort-aware variants (model probability / LOC), labelled supplementary and exploratory | Motivated by notebook 02 F5; post hoc, so not part of the pre-planned comparison |
 | 2026-11-11 | Experiments run with Python 3.13, scikit-learn 1.9.1 (same sklearn as requirements-lock) | Saved models must load in the Windows environment |
+| 2026-11-30 | Tool loads saved per-dataset pipelines only; user chooses CM1, KC1 or PC1 models | Proposal (prototype): never train on uploads |
+| 2026-11-30 | Invalid uploads are rejected with row-level messages, not imputed or clipped | Keeps the tool's inputs as transparent as the study's cleaning rules |
+| 2026-11-30 | Displayed/exported ranking breaks ties with one seeded draw (seed 42); recall in the tool averages 200 draws (1,000 for Random) via `evaluate_scores` | Reproducible exports; recall identical to research code |
+| 2026-11-30 | Risk ÷ LOC rankings offered in the tool behind an off-by-default option, labelled supplementary | Post hoc variant (2026-11-11), so not presented as a planned strategy |
+| 2026-11-30 | In-sample check compares exact metric fingerprints with each dataset's training modules | Proposal: warn when results would be optimistic |
+| 2026-11-30 | `pywinpty` in requirements-lock.txt limited to Windows with a platform marker | Lock file failed to install on macOS/Linux |
 
 ## Open items
 - Confirm module granularity per dataset from MDP documentation and cite it.
